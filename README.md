@@ -6,7 +6,7 @@ A small, dependency-free static site for Chayishi. Open `index.html` directly or
 
 Push this directory to a `chayishi-web` GitHub repository. In **Settings → Pages**, choose **Deploy from a branch**, select the default branch and `/ (root)`, and save. All links and assets are relative, so the site works at a GitHub Pages project URL as well as a custom domain.
 
-The terms and privacy pages are drafts for review. The privacy policy reflects the diagnostics changes in progress in the app; ensure those changes ship before publishing it.
+The terms and privacy pages are drafts for review. The privacy policy describes the app's diagnostics as of app pull request 274, which disabled Sentry session replay and performance tracing; publish it once a build with that change is released.
 
 The logos, icons and Newsreader font come from the Chayishi app repository (`rn-chayishi-app/assets`). The images are unmodified copies: the logos and marks from `brand/logos/v1/PNG/Transparent/`, and `icon.svg`, `icon-48.png` and `apple-touch-icon.png` from `brand/app-icons/export/`. `Newsreader-Variable.woff2` is the app's `fonts/Newsreader-Variable.ttf` repackaged as WOFF2 with fontTools, with no other change; the font license is in `assets/Newsreader-OFL.txt`.
 
