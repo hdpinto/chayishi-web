@@ -12,6 +12,8 @@ The logos, icons and Newsreader font come from the Chayishi app repository (`rn-
 
 The app ships no italic, so `Newsreader-Italic-Variable.woff2` comes from the Google Fonts repository instead (`ofl/newsreader/Newsreader-Italic[opsz,wght].ttf`, version 1.003), repackaged the same way. The upright file in that directory is byte-identical to the app's, so the two are a matched pair. Only the home page headings use the italic.
 
+The home page sets the name in Traditional Chinese, 茶藝師 (chá yì shī), in Noto Serif TC so the characters take Taiwan's standard forms. `NotoSerifTC-Chayishi.woff2` is the regular weight from the Google Fonts repository (`ofl/notoseriftc`, version 2.003) cut down to those three characters; add any new character to the file before using it. Its license is in `assets/NotoSerifTC-OFL.txt`.
+
 `404.html` is the page GitHub Pages serves for a missing URL at any depth. Its small inline script points relative links at the site root, taken as the first path segment on a `github.io` project site and the domain root otherwise.
 
 ## Credits
